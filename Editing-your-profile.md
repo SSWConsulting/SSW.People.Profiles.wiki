@@ -10,7 +10,8 @@ This is a breakdown of the default profile. The bolded segment is your profile d
 * You can edit anything that has been highlighted yellow
 * Red entries cannot be left blank.
 
-```---
+```
+---
 currentEmployee: true
 id: "bobnorthwind"
 name: "Bob Northwind"
@@ -43,7 +44,8 @@ A lot of text!
 Once you've edited your profile data, write a few paragraphs about yourself. You can add images, tables, and video, according to markdown formatting. Below are some of the basics to give you a head start – just change the yellow.
 
 ### Headings:
-```# Heading 1
+```
+# Heading 1
 ## Heading 2
 ### Heading 3
 #### Heading 4
@@ -52,12 +54,14 @@ Once you've edited your profile data, write a few paragraphs about yourself. You
 ```
 
 ### Links:
-```[I'm an inline-style link](https://www.google.com)
+```
+[I'm an inline-style link](https://www.google.com)
 
 [I'm an inline-style link with title](https://www.google.com "Google's Homepage")`
 ```
 ### Tables:
-```Colons can be used to align columns.
+```
+Colons can be used to align columns.
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | 600 |
@@ -65,11 +69,13 @@ Once you've edited your profile data, write a few paragraphs about yourself. You
 | zebra stripes | are neat      |     |
 ```
 ### Video:
-```youtube: 2G7z2mF7Onk
+```
+youtube: 2G7z2mF7Onk
 ```
 
 ### Quote:
-```> A quote looks like this
+```
+> A quote looks like this
 ```
 
 ## Badges
