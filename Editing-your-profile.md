@@ -5,7 +5,12 @@ Figure: You can make all the necessary changes on your internet browser.
 2. Your .md file looks something like this:
 Figure: This is your profile in Markdown.
 
-This is a breakdown of the default profile:
+This is a breakdown of the default profile. The bolded segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
+* Your name needs to match your name in CRM. 
+* You can edit anything that has been highlighted yellow
+* Red entries cannot be left blank.
+
+***
 
 `---`
 
@@ -16,7 +21,6 @@ This is a breakdown of the default profile:
 `name: "Bob Northwind"`
 
 `nickname: "Bobby"`
-
 
 `category: "Developers"`
 
@@ -48,14 +52,9 @@ This is a breakdown of the default profile:
 
 `---`
 
-
 `A lot of text!`
 
-
-The bolded segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
-* Your name needs to match your name in CRM. 
-* You can edit anything that has been highlighted yellow
-* Red entries cannot be left blank.
+***
 
 ## Using Markdown
 > Hint: you can use [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a complete guide to Markdown
