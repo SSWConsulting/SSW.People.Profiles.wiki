@@ -1,5 +1,8 @@
 ## New Employees
 Make sure you have completed the SugarLearning Task Configuration - [Create your Microsoft Dynamics CRM Account + Changing Work Hours](https://my.sugarlearning.com/SSW/items/8156/configuration-create-your-microsoft-dynamics-crm-account-changing-work-hours), as you’ll need a manager to set up new CRM profiles.
+
+***
+
 ## Skills
 1. Navigate to [https://live.crm.ssw.com.au/main.aspx](https://live.crm.ssw.com.au/main.aspx) and find your User Profile:
 ![Navigate to your CRM user profile](https://github.com/SSWConsulting/People/blob/master/_docs/images/CRM/Skills-01.png?raw=true)
