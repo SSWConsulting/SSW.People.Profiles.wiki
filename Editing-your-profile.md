@@ -6,30 +6,30 @@ Figure: You can make all the necessary changes on your internet browser.
 Figure: This is your profile in Markdown.
 
 This is a breakdown of the default profile:
-`---`
-`currentEmployee: true`
-`id: "bobnorthwind"`
-`name: "Bob Northwind"`
-`nickname: "Bobby"`
+`---
+currentEmployee: true
+id: "bobnorthwind"
+name: "Bob Northwind"
+nickname: "Bobby"
 
-`category: "Developers"`
-`role: "Sample Profile"`
-`qualifications: "Sample"`
-`location: "Sydney"`
+category: "Developers"
+role: "Sample Profile"
+qualifications: "Sample"
+location: "Sydney"
 
-`blog: "https://www.ssw.com.au"`
-`website: "https://www.ssw.com.au"`
-`facebook: "bobnorthwind"`
-`skype: "bobnorthwind"`
-`linkedin: "bobnorthwind"`
-`twitter: "bobnorthwind"`
-`github: "bobnorthwind"`
+blog: "https://www.ssw.com.au"
+website: "https://www.ssw.com.au"
+facebook: "bobnorthwind"
+skype: "bobnorthwind"
+linkedin: "bobnorthwind"
+twitter: "bobnorthwind"
+github: "bobnorthwind"
 
-`quote: "Working together to provide solutions to problems proactively every day, for our clients and internally"`
-`quoteAuthor: "Anonymous"`
-`---`
+quote: "Working together to provide solutions to problems proactively every day, for our clients and internally"
+quoteAuthor: "Anonymous"
+---
 
-`A lot of text!`
+A lot of text!`
 
 The bolded segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
 * Your name needs to match your name in CRM. 
