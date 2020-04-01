@@ -11,7 +11,7 @@ This is a breakdown of the default profile. The **bolded** segment is your profi
 <ul>
 <li>Your <b>name</b> needs to match your name in CRM. </li>
 <li>You can edit anything that has been <span style="background-color: yellow;">highlighted yellow</span></li>
-<li><span style="color: red;">Red</span> entries cannot be left blank.</li>
+<li><span class="danger">Red</span> entries cannot be left blank.</li>
 </ul>
 
 ```
