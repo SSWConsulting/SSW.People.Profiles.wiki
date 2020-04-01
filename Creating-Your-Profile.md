@@ -17,6 +17,8 @@
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-03.png?raw=true)
 **Figure: Check that it has _YourAccountName_/People on the left.**
 
+***
+
 ## Clone repository
 1. Navigate to your Forked Repository and clone it:
 ![Cloning...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Clone-01.png?raw=true)
@@ -25,6 +27,8 @@
 2. If you don't have a preference, select download as a ZIP.
 
 3. Once downloaded, navigate to it. You do not have to unzip it.
+
+***
 
 ## Creating a New People Profile
 1. Open the folder via Windows Explorer
@@ -52,6 +56,8 @@
 * _Firstname-Lastname_-Profile.jpg – Colour rectangular portrait on the index
 * _Firstname-Lastname_-Sketch.jpg – Black and White rectangular portrait on the index
 * _Firstname-Lastname_-Profile-Square.jpg – Colour square portrait on the profile page
+
+***
 
 ## Upload your files
 1. Navigate to your forked repository and click "Upload Files":
