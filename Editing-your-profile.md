@@ -70,7 +70,7 @@ Colons can be used to align columns.
 ```
 ### Video:
 ```
-youtube: 2G7z2mF7Onk
+`youtube: 2G7z2mF7Onk`
 ```
 
 ### Quote:
@@ -81,7 +81,8 @@ youtube: 2G7z2mF7Onk
 ## Badges
 Badges can be added via the following markdown:
 
-```[[imgBadge]] | ![Image Alt Text](../badges/Logo-Name.png)
+```
+[[imgBadge]] | ![Image Alt Text](../badges/Logo-Name.png)
 ```
 
 ### Available Badges
@@ -100,10 +101,12 @@ See Images for how to upload items to the repository
 
 ## Images
 ### Using Images:
-| Syntax | Style |
-| ```[[imgLg]] | ![Large image alt text](./Images/Bio/cat_computer.jpg)``` | Image has no limit on width |
-| ```[[imgMd]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)``` | Image will stretch to maximum 400px wide |
-| ```[[imgSm]] | ![Small image alt text](./Images/Bio/cat_computer.jpg)``` | Image will stretch to maximum 200px wide |
+Syntax | Style
+```
+[[imgLg]] | ![Large image alt text](./Images/Bio/cat_computer.jpg)
+``` | Image has no limit on width
+```[[imgMd]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)``` | Image will stretch to maximum 400px wide
+```[[imgSm]] | ![Small image alt text](./Images/Bio/cat_computer.jpg)``` | Image will stretch to maximum 200px wide
 
 ### Uploading Images:
 1. All your images need to be kept in your Bio folder, located under Images: 
