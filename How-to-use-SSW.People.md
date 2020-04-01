@@ -1,17 +1,17 @@
 ## 1. Updating CRM
-### New employees
-### Skills
+### 1. New employees
+### 2. Skills
 
 ## 2. Creating your profile
-### Fork the repository
-### Clone the repository
-### Create a new People profile
-### Upload your files
+### 1. Fork the repository
+### 2. Clone the repository
+### 3. Create a new People profile
+### 4. Upload your files
 
 ## 3. Editing your profile
-### Profile Data
-### Using Markdown
-### Badges
-### Images
+### 1. Profile Data
+### 2. Using Markdown
+### 3. Badges
+### 4. Images
 
 ## 4. Saving your profile
