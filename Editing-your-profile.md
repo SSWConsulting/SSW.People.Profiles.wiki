@@ -104,11 +104,20 @@ See Images for how to upload items to the repository
 
 ## Images
 ### Using Images:
-Large image with no limit on width: `[[imgLg]] | ![Large image alt text](./Images/Bio/cat_computer.jpg)`
+Large image with no limit on width 
+```
+[[imgLg]] | ![Large image alt text](./Images/Bio/cat_computer.jpg)
+```
 
-Medium image will stretch to maximum 400px wide: `[[imgMd]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)`
+Medium image will stretch to maximum 400px wide
+```
+[[imgMd]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)
+```
 
-Small image will stretch to maximum 200px wide: `[[imgSm]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)`
+Small image will stretch to maximum 200px wide
+```
+[[imgSm]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)
+```
 
 ### Uploading Images:
 1. All your images need to be kept in your Bio folder, located under Images:
