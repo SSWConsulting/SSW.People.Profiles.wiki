@@ -13,28 +13,28 @@ This is a breakdown of the default profile. The **bolded** segment is your profi
 * <span style="color: red;">Red</span> entries cannot be left blank.
 
 ```
-**---**
-**currentEmployee: true**
-**id: "bobnorthwind"**
-**name: "Bob Northwind"**
-**nickname: "Bobby"**
+---
+currentEmployee: true
+id: "bobnorthwind"
+name: "Bob Northwind"
+nickname: "Bobby"
 
-**category: "Developers"**
-**role: "Sample Profile"**
-**qualifications: "Sample"**
-**location: "Sydney"**
+category: "Developers"
+role: "Sample Profile"
+qualifications: "Sample"
+location: "Sydney"
 
-**blog: "https://www.ssw.com.au"**
-**website: "https://www.ssw.com.au"**
-**facebook: "bobnorthwind"**
-**skype: "bobnorthwind"**
-**linkedin: "bobnorthwind"**
-**twitter: "bobnorthwind"**
-**github: "bobnorthwind"**
+blog: "https://www.ssw.com.au"
+website: "https://www.ssw.com.au"
+facebook: "bobnorthwind"
+skype: "bobnorthwind"
+linkedin: "bobnorthwind"
+twitter: "bobnorthwind"
+github: "bobnorthwind"
 
-**quote: "Working together to provide solutions to problems every day"**
-**quoteAuthor: "Anonymous"**
-**---**
+quote: "Working together to provide solutions to problems every day"
+quoteAuthor: "Anonymous"
+---
 
 A lot of text!
 ```
