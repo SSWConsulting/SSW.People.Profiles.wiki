@@ -1,6 +1,6 @@
 ### Index
 
-**1. Updating CRM**
+**1. [Updating CRM](../1.-Updating-CRM)**
 * New employees
 * Skills
 
