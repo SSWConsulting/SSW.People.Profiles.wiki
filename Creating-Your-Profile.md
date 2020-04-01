@@ -3,17 +3,17 @@
 2. Navigate to SSW.People - https://github.com/SSWConsulting/People/
 3. Fork it!
 ![Fork the repo by clicking on the button in the right](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-01.png?raw=true)
-**Figure: Fork this repo! **
+**Figure: Fork this repo!**
 
-Forking makes a duplicate of the People repository (i.e. SSWConsulting/People to SSWSophieBelle/People). As SSWConsulting/People is a public repository, we do not have permission to write to it directly. This is for security reasons.
+> Forking makes a duplicate of the People repository (i.e. SSWConsulting/People to SSWSophieBelle/People). As SSWConsulting/People is a public repository, we do not have permission to write to it directly. This is for security reasons.
 
 4.Fork it under your own GitHub account:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-02.png?raw=true)
-**Figure: You’ll need to create a GitHub account if you haven’t. You should also be prepared for some hilarious directions to “Fork People.”**
+**Figure: You’ll need to create a GitHub account if you haven’t. You should also be prepared for some hilarious directions to “Fork People.” **
 
 5. You should end up with your own forked repository:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-03.png?raw=true)
-Figure: Check that it has YourAccountName/People on the left.
+**Figure: Check that it has YourAccountName/People on the left.**
 
 ## Clone repository
 1. Navigate to your Forked Repository and clone it:
