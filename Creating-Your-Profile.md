@@ -9,7 +9,7 @@
 
 > Forking makes a duplicate of the People repository (i.e. SSWConsulting/People to _SSWSophieBelle_/People). As SSWConsulting/People is a public repository, we do not have permission to write to it directly. This is for security reasons.
 
-4.Fork it under your own GitHub account:
+4. Fork it under your own GitHub account:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-02.png?raw=true)
 **Figure: You'll need to create a GitHub account if you haven't. You should also be prepared for some hilarious directions to "Fork People." **
 
