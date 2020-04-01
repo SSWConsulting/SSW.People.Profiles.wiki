@@ -12,7 +12,7 @@ This is a breakdown of the default profile. The **bolded** segment is your profi
 * You can edit anything that has been <span style="background-color: yellow;">highlighted yellow</span>
 * <span style="color: red;">Red</span> entries cannot be left blank.
 
-<code>
+```
 ---
 currentEmployee: true
 id: "bobnorthwind"
@@ -37,7 +37,7 @@ quoteAuthor: "Anonymous"
 ---
 
 A lot of text!
-</code>
+```
 ***
 
 ## Using Markdown
