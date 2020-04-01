@@ -1,6 +1,8 @@
 ## Fork the repository
-1. Log In to GitHub, or create an account if you haven’t already.
-2. Navigate to SSW.People - https://github.com/SSWConsulting/People/
+1. [Log in](https://github.com/login) to GitHub, or [https://github.com/join](create an account) if you haven’t already.
+
+2. Navigate to SSW.People - [https://github.com/SSWConsulting/People/](https://github.com/SSWConsulting/People/)
+
 3. Fork it!
 ![Fork the repo by clicking on the button in the right](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-01.png?raw=true)
 **Figure: Fork this repo!**
@@ -9,7 +11,7 @@
 
 4.Fork it under your own GitHub account:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-02.png?raw=true)
-**Figure: You’ll need to create a GitHub account if you haven’t. You should also be prepared for some hilarious directions to “Fork People.” **
+**Figure: You'll need to create a GitHub account if you haven’t. You should also be prepared for some hilarious directions to 'Fork People.' **
 
 5. You should end up with your own forked repository:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-03.png?raw=true)
@@ -21,6 +23,7 @@
 **Figure: Clone the repository to add new files**
 
 2. If you don’t have a preference, select download as a ZIP.
+
 3. Once downloaded, navigate to it. You do not have to unzip it.
 
 ## Creating a New People Profile
