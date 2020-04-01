@@ -8,7 +8,7 @@
 **Figure: This is your profile in Markdown.**
 
 This is a breakdown of the default profile. The **bolded** segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
-* Your **name **needs to match your name in CRM.
+* Your **name** needs to match your name in CRM.
 * You can edit anything in _italics_
 * Underlined entries cannot be left blank.
 
