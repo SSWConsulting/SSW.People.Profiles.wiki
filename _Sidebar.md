@@ -11,9 +11,9 @@
 * [Upload your files](2.-Creating-your-profile#upload-your-files)
 
 **3. [Editing your profile](3.-Editing-your-profile)**
-* [Profile data](2.-Editing-your-profile#profile-data)
-* [Using Markdown](2.-Editing-your-profile#using-markdown)
-* [Badges](2.-Editing-your-profile#badges)
-* [Images](2.-Editing-your-profile#images)
+* [Profile data](3.-Editing-your-profile#profile-data)
+* [Using Markdown](3.-Editing-your-profile#using-markdown)
+* [Badges](3.-Editing-your-profile#badges)
+* [Images](3.-Editing-your-profile#images)
 
 **4. [Saving your profile](4.-Saving-your-profile)**
