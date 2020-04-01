@@ -12,47 +12,30 @@ This is a breakdown of the default profile. The bolded segment is your profile d
 
 ***
 
-`---`
+```---
+currentEmployee: true
+id: "bobnorthwind"
+name: "Bob Northwind"
+nickname: "Bobby"
 
-`currentEmployee: true`
+category: "Developers"
+role: "Sample Profile"
+qualifications: "Sample"
+location: "Sydney"
 
-`id: "bobnorthwind"`
+blog: "https://www.ssw.com.au"
+website: "https://www.ssw.com.au"
+facebook: "bobnorthwind"
+skype: "bobnorthwind"
+linkedin: "bobnorthwind"
+twitter: "bobnorthwind"
+github: "bobnorthwind"
 
-`name: "Bob Northwind"`
+quote: "Working together to provide solutions to problems proactively every day, for our clients and internally"
+quoteAuthor: "Anonymous"
+---
 
-`nickname: "Bobby"`
-
-`category: "Developers"`
-
-`role: "Sample Profile"`
-
-`qualifications: "Sample"`
-
-`location: "Sydney"`
-
-
-`blog: "https://www.ssw.com.au"`
-
-`website: "https://www.ssw.com.au"`
-
-`facebook: "bobnorthwind"`
-
-`skype: "bobnorthwind"`
-
-`linkedin: "bobnorthwind"`
-
-`twitter: "bobnorthwind"`
-
-`github: "bobnorthwind"`
-
-
-`quote: "Working together to provide solutions to problems proactively every day, for our clients and internally"`
-
-`quoteAuthor: "Anonymous"`
-
-`---`
-
-`A lot of text!`
+A lot of text!```
 
 ***
 
