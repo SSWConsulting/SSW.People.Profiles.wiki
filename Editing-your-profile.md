@@ -1,7 +1,7 @@
 ## Profile Data
 1. Click the Edit icon to start:
 ![Click on the pencil icon to start editing](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Profile-01.png?raw=true)
-**Figure: You can make all the necessary changes on your internet browser. **
+**Figure: You can make all the necessary changes on your internet browser.**
 
 2. Your .md file looks something like this:
 ![You'll see a table and a lot of text](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Profile-02.png?raw=true)
@@ -13,28 +13,28 @@ This is a breakdown of the default profile. The **bolded** segment is your profi
 * <span style="color: red;">Red</span> entries cannot be left blank.
 
 ```
----
-currentEmployee: true
-id: "bobnorthwind"
-name: "Bob Northwind"
-nickname: "Bobby"
+**---**
+**currentEmployee: true**
+**id: "bobnorthwind"**
+**name: "Bob Northwind"**
+**nickname: "Bobby"**
 
-category: "Developers"
-role: "Sample Profile"
-qualifications: "Sample"
-location: "Sydney"
+**category: "Developers"**
+**role: "Sample Profile"**
+**qualifications: "Sample"**
+**location: "Sydney"**
 
-blog: "https://www.ssw.com.au"
-website: "https://www.ssw.com.au"
-facebook: "bobnorthwind"
-skype: "bobnorthwind"
-linkedin: "bobnorthwind"
-twitter: "bobnorthwind"
-github: "bobnorthwind"
+**blog: "https://www.ssw.com.au"**
+**website: "https://www.ssw.com.au"**
+**facebook: "bobnorthwind"**
+**skype: "bobnorthwind"**
+**linkedin: "bobnorthwind"**
+**twitter: "bobnorthwind"**
+**github: "bobnorthwind"**
 
-quote: "Working together to provide solutions to problems every day"
-quoteAuthor: "Anonymous"
----
+**quote: "Working together to provide solutions to problems every day"**
+**quoteAuthor: "Anonymous"**
+**---**
 
 A lot of text!
 ```
