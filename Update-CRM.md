@@ -4,6 +4,7 @@ Make sure you have completed the SugarLearning Task Configuration - [Create your
 1. Navigate to [https://live.crm.ssw.com.au/main.aspx](https://live.crm.ssw.com.au/main.aspx) and find your User Profile:
  
 Figure: Your user profile in CRM
-2.	Follow the SugarLearning task CRM - [CRM - Add your details to CRM (for web profile and Sophie Bot)](https://my.sugarlearning.com/SSW/items/13213/crm-add-your-details-to-crm-for-web-profile-and-sophie-bot) to complete and update your CRM skills.
+
+2. Follow the SugarLearning task CRM - [CRM - Add your details to CRM (for web profile and Sophie Bot)](https://my.sugarlearning.com/SSW/items/13213/crm-add-your-details-to-crm-for-web-profile-and-sophie-bot) to complete and update your CRM skills.
 > Important: Any changes to your CRM skills will take 1 minute to be deployed to SSW.People.
  
