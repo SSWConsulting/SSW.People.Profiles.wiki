@@ -10,8 +10,6 @@ This is a breakdown of the default profile. The bolded segment is your profile d
 * You can edit anything that has been highlighted yellow
 * Red entries cannot be left blank.
 
-***
-
 ```---
 currentEmployee: true
 id: "bobnorthwind"
@@ -35,8 +33,8 @@ quote: "Working together to provide solutions to problems proactively every day,
 quoteAuthor: "Anonymous"
 ---
 
-A lot of text!```
-
+A lot of text!
+```
 ***
 
 ## Using Markdown
