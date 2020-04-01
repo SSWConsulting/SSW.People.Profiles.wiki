@@ -43,7 +43,7 @@ A lot of text!
 ## Using Markdown
 > Hint: you can use [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a complete guide to Markdown
 
-Once you've edited your profile data, write a few paragraphs about yourself. You can add images, tables, and video, according to markdown formatting. Below are some of the basics to give you a head start – just change the yellow.
+Once you've edited your profile data, write a few paragraphs about yourself. You can add images, tables, and video, according to markdown formatting. Below are some of the basics to give you a head start.
 
 ### Headings:
 ```
@@ -95,7 +95,8 @@ If you'd like to add your own badges, please make sure they are compliant:
 * Square and 135px width and height
 * Named correctly as either Developer, Designer, SysAdmin, or Certification – followed by the name of the badge
 * Uploaded to the /badges folder
-Figure: badges can be found in the root of the People repository
+![The location of the badges folder](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Badges-01.png?raw=true)
+**Figure: Badges can be found in the root of the People repository**
 
 * Added as an available badge to this wiki entry
 
@@ -103,30 +104,24 @@ See Images for how to upload items to the repository
 
 ## Images
 ### Using Images:
-Large image with no limit on width:
-```
-[[imgLg]] | ![Large image alt text](./Images/Bio/cat_computer.jpg)
-```
+Large image with no limit on width: `[[imgLg]] | ![Large image alt text](./Images/Bio/cat_computer.jpg)`
 
-Medium image will stretch to maximum 400px wide:
-```
-[[imgMd]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)
-```
+Medium image will stretch to maximum 400px wide: `[[imgMd]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)`
 
-Small image will stretch to maximum 200px wide:
-```
-[[imgSm]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)
-```
+Small image will stretch to maximum 200px wide: `[[imgSm]] | ![Medium image alt text](./Images/Bio/cat_computer.jpg)`
 
 ### Uploading Images:
-1. All your images need to be kept in your Bio folder, located under Images: 
-Figure: _Firstname-Lastname_ > Images > Bio
+1. All your images need to be kept in your Bio folder, located under Images:
+![Keep your personal uploads together](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Images-01.png?raw=true)
+**Figure: _Firstname-Lastname_ > Images > Bio**
 
 2. Click on "Upload files":
-Figure: Make sure you are in the correct folder
+![Click on upload](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Images-02.png?raw=true)
+**Figure: Make sure you are in the correct folder**
 
 3. You can upload as many images as you like:
-Figure: Don't forget to add a check-in description before hitting "Commit changes"
+![You can do bulk uploads](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Images-03.png?raw=true)
+**Figure: Don't forget to add a check-in description before hitting "Commit changes"**
 
 4. Reference your new images with the same syntax as above.
 
