@@ -1,14 +1,16 @@
 ## Profile Data
 1. Click the Edit icon to start:
+![Click on the pencil icon to start editing](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Profile-01.png?raw=true)
 Figure: You can make all the necessary changes on your internet browser. 
 
 2. Your .md file looks something like this:
+![You'll see a table and a lot of text](https://github.com/SSWConsulting/People/blob/master/_docs/images/Editing/Profile-01.png?raw=true)
 Figure: This is your profile in Markdown.
 
-This is a breakdown of the default profile. The bolded segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
-* Your name needs to match your name in CRM. 
-* You can edit anything that has been highlighted yellow
-* Red entries cannot be left blank.
+This is a breakdown of the default profile. The **bolded** segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
+* Your _name_ needs to match your name in CRM. 
+* You can edit anything that has been <span style="background-color: yellow;">highlighted yellow</span>
+* <span style="color: red;">Red</span> entries cannot be left blank.
 
 ```
 ---
