@@ -11,7 +11,7 @@
 
 4. Fork it under your own GitHub account:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-02.png?raw=true)
-**Figure: You'll need to create a GitHub account if you haven't. You should also be prepared for some hilarious directions to "Fork People." **
+**Figure: You'll need to create a GitHub account if you haven't. You should also be prepared for some hilarious directions to "Fork People."**
 
 5. You should end up with your own forked repository:
 ![Forking...](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Fork-03.png?raw=true)
