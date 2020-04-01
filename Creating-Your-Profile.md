@@ -45,6 +45,7 @@
 
 5. Inside the Images folder, delete Bob's images and place your photos.
 ![Paste your photos](https://github.com/SSWConsulting/People/blob/master/_docs/images/Creating/Create-05.png?raw=true)
+
 **Figure: There should be three images and the Bio folder.**
 
 6. Your photos need to have the correct naming:
