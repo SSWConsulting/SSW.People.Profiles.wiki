@@ -8,9 +8,11 @@
 **Figure: This is your profile in Markdown.**
 
 This is a breakdown of the default profile. The **bolded** segment is your profile data and will need to remain in your file, but anything after that is example markdown and can be safely replaced. 
-* Your _name_ needs to match your name in CRM. 
-* You can edit anything that has been <span style="background-color: yellow;">highlighted yellow</span>
-* <span style="color: red;">Red</span> entries cannot be left blank.
+<ul>
+<li>Your <b>name</b> needs to match your name in CRM. </li>
+<li>You can edit anything that has been <span style="background-color: yellow;">highlighted yellow</span></li>
+<li><span style="color: red;">Red</span> entries cannot be left blank.</li>
+</ul>
 
 ```
 ---
