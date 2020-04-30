@@ -14,7 +14,7 @@
 * [Profile data](3.-Editing-your-profile#profile-data)
 * [Using Markdown](3.-Editing-your-profile#using-markdown)
 * [Badges](3.-Editing-your-profile#badges)
-** [Badge Library](3a.-Badge-Library)
+* [Badge Library](3a.-Badge-Library)
 * [Images](3.-Editing-your-profile#images)
 
 **4. [Saving your profile](4.-Saving-your-profile)**
