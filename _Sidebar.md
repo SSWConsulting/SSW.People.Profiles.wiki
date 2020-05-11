@@ -18,5 +18,5 @@
 
 **4. [Saving your profile](4.-Saving-your-profile)**
 
-**Appendix
+**Appendix**
 * [Badge Library](3a.-Badge-Library)
