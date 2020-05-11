@@ -19,4 +19,4 @@
 **4. [Saving your profile](4.-Saving-your-profile)**
 
 **Appendix**
-* [Badge Library](3a.-Badge-Library)
+* [Badge Library](Badge-Library)
