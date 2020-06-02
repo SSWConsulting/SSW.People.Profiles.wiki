@@ -15,6 +15,7 @@
 * [Using Markdown](3.-Editing-your-profile#using-markdown)
 * [Badges](3.-Editing-your-profile#badges)
 * [Images](3.-Editing-your-profile#images)
+* [Audio](3.-Editing-your-profile#audio)
 
 **4. [Saving your profile](4.-Saving-your-profile)**
 
