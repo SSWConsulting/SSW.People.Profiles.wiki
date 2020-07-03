@@ -1,16 +1,16 @@
 This is the list of all the badges available to display on your profile using the custom tag `[[imgBadge]]`. 
 
 ## Adding a badge
-Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/People/wiki/3.-Editing-your-profile#badges) for instructions.
+Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/3.-Editing-your-profile#badges) for instructions.
 
 ## Certifications
 ### CISCO
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-Cisco-ccda.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-Cisco-ccdp.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-Cisco-ccna.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-Cisco-ccnp.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-Cisco-ccda.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-Cisco-ccdp.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-Cisco-ccna.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-Cisco-ccnp.png"/></td>
 </tr>
 <tr>
 <td>Certification-Cisco-ccda.png</td>
@@ -23,10 +23,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Google
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-ads-display.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-ads-mobile.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-ads-search.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-ads-video.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-ads-display.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-ads-mobile.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-ads-search.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-ads-video.png"/></td>
 </tr>
 <tr>
 <td>Certification-google-ads-display.png</td>
@@ -35,10 +35,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-google-ads-video.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-analytics-individual.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-digital-sales.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-shopping.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-award-ads-display.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-analytics-individual.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-digital-sales.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-shopping.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-award-ads-display.png"/></td>
 </tr>
 <tr>
 <td>Certification-google-analytics-individual.png</td>
@@ -47,10 +47,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-google-award-ads-display.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-award-ads-fundamentals.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-award-ads-mobile.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-award-ads-search.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-award-ads-shopping.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-award-ads-fundamentals.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-award-ads-mobile.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-award-ads-search.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-award-ads-shopping.png"/></td>
 </tr>
 <tr>
 <td>Certification-google-award-ads-fundamentals.png</td>
@@ -59,7 +59,7 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-google-award-ads-shopping.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-google-award-ads-video.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-google-award-ads-video.png"/></td>
 </tr>
 <tr>
 <td>Certification-google-award-ads-video.png</td>
@@ -69,10 +69,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Microsoft
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-developer-alm.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-developer-app-builder.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-developer-sharepoint.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-developer-webapps.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-developer-alm.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-developer-app-builder.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-developer-sharepoint.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-developer-webapps.png"/></td>
 </tr>
 <tr>
 <td>Certification-microsoft-developer-alm.png</td>
@@ -81,9 +81,9 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-microsoft-developer-webapps.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-mvp.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-professional.jpg"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-microsoft-regional-director.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-mvp.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-professional.jpg"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-microsoft-regional-director.png"/></td>
 </tr>
 <tr>
 <td>Certification-microsoft-mvp.png</td>
@@ -95,10 +95,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Scrum Alliance
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-developer-1.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-developer-2.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-master.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-master-2.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-developer-1.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-developer-2.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-master.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-master-2.png"/></td>
 </tr>
 <tr>
 <td>Certification-scrumalliance-developer-1.png</td>
@@ -107,10 +107,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-scrumalliance-master-2.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-master-3.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-owner-1.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-owner-2.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-owner-3.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-master-3.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-owner-1.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-owner-2.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-owner-3.png"/></td>
 </tr>
 <tr>
 <td>Certification-scrumalliance-master-3.png</td>
@@ -119,7 +119,7 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-scrumalliance-owner-3.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumalliance-trainer.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumalliance-trainer.png"/></td>
 </tr>
 <tr>
 <td>Certification-scrumalliance-trainer.png</td>
@@ -129,10 +129,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Scrum.org
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-developer.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-master-1.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-master-2.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-product-owner.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-developer.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-master-1.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-master-2.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-product-owner.png"/></td>
 </tr>
 <tr>
 <td>Certification-scrumorg-developer.png</td>
@@ -141,9 +141,9 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Certification-scrumorg-product-owner.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-product-owner-adv.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-trainer.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Certification-scrumorg-ux.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-product-owner-adv.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-trainer.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Certification-scrumorg-ux.png"/></td>
 </tr>
 <tr>
 <td>Certification-scrumorg-product-owner-adv.png</td>
@@ -155,10 +155,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ## Events
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-DDD-Brisbane.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-hackday-ai.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-hackday-angular.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-hackday-xamarin.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-DDD-Brisbane.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-hackday-ai.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-hackday-angular.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-hackday-xamarin.png"/></td>
 </tr>
 <tr>
 <td>Event-DDD-Brisbane.png</td>
@@ -167,9 +167,9 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Event-hackday-xamarin.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-Microsoft-Ignite.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-ug-melbourne.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Event-ug-sydney.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-Microsoft-Ignite.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-ug-melbourne.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Event-ug-sydney.png"/></td>
 <td></td>
 </tr>
 <tr>
@@ -184,10 +184,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Microsoft Azure
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-azure.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-azure-devops.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-azure-iot.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-azure-machinelearning.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-azure.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-azure-devops.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-azure-iot.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-azure-machinelearning.png"/></td>
 </tr>
 <tr>
 <td>Business-microsoft-azure.png</td>
@@ -197,7 +197,7 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 </tr>
 <tr>
 <td colspan="4">
-<img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-azure-devops-banner.png"/>
+<img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-azure-devops-banner.png"/>
 </td>
 </tr>
 <tr>
@@ -209,9 +209,9 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Microsoft Dynamics
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-dynamics.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-dynamics-powerapps.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-dynamics-powerbi.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-dynamics.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-dynamics-powerapps.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-dynamics-powerbi.png"/></td>
 <td></td>
 </tr>
 <tr>
@@ -225,10 +225,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Microsoft Office365
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-office365.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-office365-exchange.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-office365-onedrive.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-office365-sharepoint.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-office365.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-office365-exchange.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-office365-onedrive.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-office365-sharepoint.png"/></td>
 </tr>
 <tr>
 <td>Business-microsoft-office365.png</td>
@@ -237,7 +237,7 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Business-microsoft-office365-sharepoint.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-microsoft-office365-teams.png"/></td></tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-microsoft-office365-teams.png"/></td></tr>
 <tr>
 <td>Business-microsoft-office365-teams.png</td>
 </tr>
@@ -246,9 +246,9 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ### Other
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-itil.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-scrum.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Business-zendesk.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-itil.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-scrum.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Business-zendesk.png"/></td>
 <td></td>
 </tr>
 <tr>
@@ -262,10 +262,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ## Developers
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-angular.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-azure-function.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-blazor.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-cognitive-services.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-angular.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-azure-function.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-blazor.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-cognitive-services.png"/></td>
 </tr>
 <tr>
 <td>Developer-angular.png</td>
@@ -274,10 +274,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Developer-cognitive-services.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-c-sharp.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-devops.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-docker.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-dotnet-code.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-c-sharp.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-devops.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-docker.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-dotnet-code.png"/></td>
 </tr>
 <tr>
 <td>Developer-c-sharp.png</td>
@@ -286,10 +286,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Developer-dotnet-code.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-dotnet-core.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-dotnet-foundation.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-dotnet-machine-learning.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-dotnet-mvc.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-dotnet-core.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-dotnet-foundation.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-dotnet-machine-learning.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-dotnet-mvc.png"/></td>
 </tr>
 <tr>
 <td>Developer-dotnet-core.png</td>
@@ -298,10 +298,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Developer-dotnet-mvc.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-j-query.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-js.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-kubernetes.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-linux.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-j-query.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-js.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-kubernetes.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-linux.png"/></td>
 </tr>
 <tr>
 <td>Developer-j-query.png</td>
@@ -310,10 +310,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Developer-linux.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-ngrx.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-node-js.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-powershell.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-python.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-ngrx.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-node-js.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-powershell.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-python.png"/></td>
 </tr>
 <tr>
 <td>Developer-ngrx.png</td>
@@ -322,10 +322,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Developer-python.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-react.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-rxjs.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-sitefinity.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-vuejs.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-react.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-rxjs.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-sitefinity.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-vuejs.png"/></td>
 </tr>
 <tr>
 <td>Developer-react.png</td>
@@ -334,7 +334,7 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Developer-vuejs.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Developer-xamarin.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Developer-xamarin.png"/></td>
 </tr>
 <tr>
 <td>Developer-xamarin.png</td>
@@ -344,10 +344,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ## Designers
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-adobe-aftereffects.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-adobe-illustrator.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-adobe-indesign.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-adobe-photoshop.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-adobe-aftereffects.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-adobe-illustrator.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-adobe-indesign.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-adobe-photoshop.png"/></td>
 </tr>
 <tr>
 <td>Designer-adobe-aftereffects.png</td>
@@ -356,10 +356,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Designer-adobe-photoshop.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-adobe-premiere.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-web-ux.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-figma.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-sketch.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-adobe-premiere.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-web-ux.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-figma.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-sketch.png"/></td>
 </tr>
 <tr>
 <td>Designer-adobe-premiere.png</td>
@@ -368,10 +368,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Designer-adobe-sketch.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-pwa.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-mobile-android.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-mobile-ios.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-web-css3.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-pwa.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-mobile-android.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-mobile-ios.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-web-css3.png"/></td>
 </tr>
 <tr>
 <td>Designer-pwa.png</td>
@@ -380,10 +380,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>Designer-web-css3.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-web-html5.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-camera.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-youtube.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/Designer-vimeo.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-web-html5.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-camera.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-youtube.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/Designer-vimeo.png"/></td>
 </tr>
 <tr>
 <td>Designer-web-html5.png</td>
@@ -397,10 +397,10 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 ## SysAdmin
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/SysAdmin-aruba.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/SysAdmin-cisco.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/SysAdmin-CISM.png"/></td>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/SysAdmin-CRISC.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/SysAdmin-aruba.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/SysAdmin-cisco.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/SysAdmin-CISM.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/SysAdmin-CRISC.png"/></td>
 </tr>
 <tr>
 <td>SysAdmin-aruba.png</td>
@@ -409,7 +409,7 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/Peop
 <td>SysAdmin-CRISC.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/People/blob/master/badges/SysAdmin-microsoft-hyper-v.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/master/badges/SysAdmin-microsoft-hyper-v.png"/></td>
 </tr>
 <tr>
 <td>SysAdmin-microsoft-hyper-v.png</td>
