@@ -2,9 +2,7 @@
 
 **1. [Updating CRM](1.-Updating-CRM)**
 * [New employees](1.-Updating-CRM#new-employees)
-* [Name]()
-* [Title]()
-* [Location]()
+* [Name, Title, Location]()
 * [Skills](1.-Updating-CRM#skills)
 * [Social links]()
 
