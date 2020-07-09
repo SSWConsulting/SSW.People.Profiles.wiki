@@ -2,7 +2,11 @@
 
 **1. [Updating CRM](1.-Updating-CRM)**
 * [New employees](1.-Updating-CRM#new-employees)
+* [Name]()
+* [Title]()
+* [Location]()
 * [Skills](1.-Updating-CRM#skills)
+* [Social links]()
 
 **2. [Creating your profile](2.-Creating-your-profile)**
 * [Fork the repository](2.-Creating-your-profile#fork-the-repository)
