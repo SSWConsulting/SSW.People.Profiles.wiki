@@ -22,7 +22,7 @@
 
 **4. [Saving your profile](4.-Saving-your-profile)**
 
-**5. [Data structure](5.-Data-structure)
+**5. [Data structure](5.-Data-structure)**
 
 **Appendix**
 * [Badge Library](Badge-Library)
