@@ -24,6 +24,8 @@
 **5. [Saving your profile](5.-Saving-your-profile)**
 
 **6. [Data structure](6.-Data-structure)**
+* [Json data](6.-Data-structure#json-data)
+* [Markdown data](6.-Data-structure#markdown-data)
 
 **Appendix**
 * [Badge Library](Badge-Library)
