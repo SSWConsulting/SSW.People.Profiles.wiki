@@ -16,16 +16,18 @@
 **4. [Editing your profile](4.-Editing-your-profile)**
 * [Profile data](4.-Editing-your-profile#profile-data)
 * [Using Markdown](4.-Editing-your-profile#using-markdown)
-* [Extra - Badges](4.-Editing-your-profile#extra---badges)
-* [Extra - Images](4.-Editing-your-profile#extra---images)
-* [Extra - Audio](4.-Editing-your-profile#extra---audio)
-* [Extra - Youtube Playlist](4.-Editing-your-profile#extra---youtube-playlist)
 
-**5. [Saving your profile](5.-Saving-your-profile)**
+**5. [Extras - Editing your profile](5.-Extras---Editing-your-profile)**
+* [Extra - Badges](5.-Editing-your-profile#extra---badges)
+* [Extra - Images](5.-Editing-your-profile#extra---images)
+* [Extra - Audio](5.-Editing-your-profile#extra---audio)
+* [Extra - Youtube Playlist](5.-Editing-your-profile#extra---youtube-playlist)
 
-**6. [Data structure](6.-Data-structure)**
-* [Json data](6.-Data-structure#json-data)
-* [Markdown data](6.-Data-structure#markdown-data)
+**6. [Saving your profile](6.-Saving-your-profile)**
+
+**7. [Data structure](7.-Data-structure)**
+* [Json data](7.-Data-structure#json-data)
+* [Markdown data](7.-Data-structure#markdown-data)
 
 **Appendix**
 * [Badge Library](Badge-Library)
