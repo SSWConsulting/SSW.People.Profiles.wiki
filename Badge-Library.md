@@ -416,4 +416,6 @@ Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/SSW.
 </tr>
 </table>
 
-![End](https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/.github/instructions/images/Flag.gif)
+<p align="center">
+  <img width="300" src="https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/.github/instructions/images/Flag.gif">
+</p>
