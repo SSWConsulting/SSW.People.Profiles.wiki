@@ -10,14 +10,14 @@
 * [Fork the repository](2.-Creating-your-profile#fork-the-repository)
 * [Clone the repository](2.-Creating-your-profile#clone-the-repository)
 * [Create a new People profile](2.-Creating-your-profile#create-a-new-people-profile)
-* [Upload your files](2.-Creating-your-profile#upload-your-files)
+* [Add your profile image](2.-Creating-your-profile#add-your-profile-image)
 
 **3. [Editing your profile](3.-Editing-your-profile)**
 * [Profile data](3.-Editing-your-profile#profile-data)
 * [Using Markdown](3.-Editing-your-profile#using-markdown)
-* [Badges](3.-Editing-your-profile#badges)
-* [Images](3.-Editing-your-profile#images)
-* [Audio](3.-Editing-your-profile#audio)
+* [Extra - Badges](3.-Editing-your-profile#badges)
+* [Extra - Images](3.-Editing-your-profile#images)
+* [Extra - Audio](3.-Editing-your-profile#audio)
 
 **4. [Saving your profile](4.-Saving-your-profile)**
 
