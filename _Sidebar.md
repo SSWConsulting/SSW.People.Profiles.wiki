@@ -18,6 +18,7 @@
 * [Extra - Badges](3.-Editing-your-profile#extra---badges)
 * [Extra - Images](3.-Editing-your-profile#extra---images)
 * [Extra - Audio](3.-Editing-your-profile#extra---audio)
+* [Extra - Youtube Playlist](3.-Editing-your-profile#extra---youtube-playlist)
 
 **4. [Saving your profile](4.-Saving-your-profile)**
 
