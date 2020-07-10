@@ -41,5 +41,5 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 
 **Figure: Widgets indicated on the above image**
 
-Extra:
+Other widgets not in the above images:
 * [Youtube widget](5.-Extras---Editing-your-profile#extra---youtube-widget)
