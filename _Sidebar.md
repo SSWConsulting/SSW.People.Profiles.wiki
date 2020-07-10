@@ -7,11 +7,11 @@
 * [Skills](2.-Updating-CRM#skills)
 * [Social links](2.-Updating-CRM#social-links)
 
-**3. [Creating your profile](2.-Creating-your-profile)**
-* [Fork the repository](2.-Creating-your-profile#fork-the-repository)
-* [Clone the repository](2.-Creating-your-profile#clone-the-repository)
-* [Create a new People profile](2.-Creating-your-profile#create-a-new-people-profile)
-* [Add your profile image](2.-Creating-your-profile#add-your-profile-image)
+**3. [Creating your profile](3.-Creating-your-profile)**
+* [Fork the repository](3.-Creating-your-profile#fork-the-repository)
+* [Clone the repository](3.-Creating-your-profile#clone-the-repository)
+* [Create a new People profile](3.-Creating-your-profile#create-a-new-people-profile)
+* [Add your profile image](3.-Creating-your-profile#add-your-profile-image)
 
 **4. [Editing your profile](3.-Editing-your-profile)**
 * [Profile data](3.-Editing-your-profile#profile-data)
