@@ -29,5 +29,5 @@
 * [Json data](7.-Data-structure#json-data)
 * [Markdown data](7.-Data-structure#markdown-data)
 
-**Appendix**
+**8. Appendix**
 * [Badge Library](Badge-Library)
