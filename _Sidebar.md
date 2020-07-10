@@ -1,7 +1,7 @@
 ### Index
 **1. [Quick Edits](1.-Quick-Edits)**
 
-**2. [Updating CRM](1.-Updating-CRM)**
+**2. [Updating CRM](2.-Updating-CRM)**
 * [New employees](1.-Updating-CRM#new-employees)
 * [Name, Title, Location](1.-Updating-CRM#name-title-location)
 * [Skills](1.-Updating-CRM#skills)
