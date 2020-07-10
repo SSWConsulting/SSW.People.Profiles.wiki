@@ -2,10 +2,10 @@
 **1. [Quick Edits](1.-Quick-Edits)**
 
 **2. [Updating CRM](2.-Updating-CRM)**
-* [New employees](1.-Updating-CRM#new-employees)
-* [Name, Title, Location](1.-Updating-CRM#name-title-location)
-* [Skills](1.-Updating-CRM#skills)
-* [Social links](1.-Updating-CRM#social-links)
+* [New employees](2.-Updating-CRM#new-employees)
+* [Name, Title, Location](2.-Updating-CRM#name-title-location)
+* [Skills](2.-Updating-CRM#skills)
+* [Social links](2.-Updating-CRM#social-links)
 
 **3. [Creating your profile](2.-Creating-your-profile)**
 * [Fork the repository](2.-Creating-your-profile#fork-the-repository)
