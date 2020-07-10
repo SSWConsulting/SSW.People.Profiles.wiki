@@ -13,14 +13,12 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 <table >
 <tr>
 <td width="2000">
-Top-left:
 <ul>
 <li><a href="../2.-Updating-CRM#name-widget" >Name widget</a></li>
 <li><a href="../2.-Updating-CRM#skills-widget" >Skills widget</a></li>
 </ul>
 </td>
 <td width="2000">
-Top-right:
 <ul>
 <li><a href="../2.-Updating-CRM#social-widget" >Social widget</a></li>
 </ul>
@@ -28,20 +26,20 @@ Top-right:
 </tr>
 <tr>
 <td>
-Bottom-left:
 <ul>
 <li><a href="../3.-Creating-your-profile#picture-widget" >Picture widget</a></li>
 <li><a href="../5.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
 </ul>
 </td>
 <td>
-Bottom-right:
 <ul>
 <li><a href="../4.-Editing-your-profile#main-widget" >Main widget</a></li>
 </ul>
 </td>
 </tr>
 </table>
+
+**Figure: Widgets indicated on the above image**
 
 Extra:
 * [Youtube widget](5.-Extras---Editing-your-profile#extra---youtube-widget)
