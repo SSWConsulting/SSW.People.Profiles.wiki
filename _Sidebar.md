@@ -21,7 +21,7 @@
 * [Extra - Audio](4.-Editing-your-profile#extra---audio)
 * [Extra - Youtube Playlist](4.-Editing-your-profile#extra---youtube-playlist)
 
-**5. [Saving your profile](4.-Saving-your-profile)**
+**5. [Saving your profile](5.-Saving-your-profile)**
 
 **6. [Data structure](6.-Data-structure)**
 
