@@ -10,19 +10,38 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 ![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-all-areas.png)
 **Figure: Highlighted are the different areas that can be edited on the profile**
 
+<table>
+<tr>
+<td>
 Top-left:
-* [Name widget](2.-Updating-CRM#name-widget)
-* [Skills widget](2.-Updating-CRM#skills-widget)
-
+<ul>
+<li><a href="../2.-Updating-CRM#name-widget" >Name widget</a></li>
+<li><a href="../2.-Updating-CRM#skills-widget" >Skills widget</a></li>
+</ul>
+</td>
+<td>
 Top-right:
-* [Social widget](2.-Updating-CRM#social-widget)
-
+<ul>
+<li><a href="../2.-Updating-CRM#social-widget" >Social widget</a></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
 Bottom-left:
-* [Picture widget](3.-Creating-your-profile#picture-widget)
-* [Audio widget](5.-Extras---Editing-your-profile#extra---audio-widget)
-
+<ul>
+<li><a href="../3.-Creating-your-profile#picture-widget" >Picture widget</a></li>
+<li><a href="../5.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
+</ul>
+</td>
+<td>
 Bottom-right:
-* [Main widget](4.-Editing-your-profile#main-widget)
+<ul>
+<li><a href="../4.-Editing-your-profile#main-widget" >Main widget</a></li>
+</ul>
+</td>
+</tr>
+</table>
 
 Extra:
 * [Youtube widget](5.-Extras---Editing-your-profile#extra---youtube-widget)
