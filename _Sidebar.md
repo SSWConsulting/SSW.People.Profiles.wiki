@@ -18,10 +18,10 @@
 * [Using Markdown](4.-Editing-your-profile#using-markdown)
 
 **5. [Extras - Editing your profile](5.-Extras---Editing-your-profile)**
-* [Extra - Badges](5.-Editing-your-profile#extra---badges)
-* [Extra - Images](5.-Editing-your-profile#extra---images)
-* [Extra - Audio](5.-Editing-your-profile#extra---audio)
-* [Extra - Youtube Playlist](5.-Editing-your-profile#extra---youtube-playlist)
+* [Badges](5.-Extras---Editing-your-profile#extra---badges)
+* [Images](5.-Extras---Editing-your-profile#extra---images)
+* [Audio](5.-Extras---Editing-your-profile#extra---audio)
+* [Youtube Playlist](5.-Extras---Editing-your-profile#extra---youtube-playlist)
 
 **6. [Saving your profile](6.-Saving-your-profile)**
 
