@@ -13,13 +13,13 @@
 * [Create a new People profile](3.-Creating-your-profile#create-a-new-people-profile)
 * [Add your profile image](3.-Creating-your-profile#add-your-profile-image)
 
-**4. [Editing your profile](3.-Editing-your-profile)**
-* [Profile data](3.-Editing-your-profile#profile-data)
-* [Using Markdown](3.-Editing-your-profile#using-markdown)
-* [Extra - Badges](3.-Editing-your-profile#extra---badges)
-* [Extra - Images](3.-Editing-your-profile#extra---images)
-* [Extra - Audio](3.-Editing-your-profile#extra---audio)
-* [Extra - Youtube Playlist](3.-Editing-your-profile#extra---youtube-playlist)
+**4. [Editing your profile](4.-Editing-your-profile)**
+* [Profile data](4.-Editing-your-profile#profile-data)
+* [Using Markdown](4.-Editing-your-profile#using-markdown)
+* [Extra - Badges](4.-Editing-your-profile#extra---badges)
+* [Extra - Images](4.-Editing-your-profile#extra---images)
+* [Extra - Audio](4.-Editing-your-profile#extra---audio)
+* [Extra - Youtube Playlist](4.-Editing-your-profile#extra---youtube-playlist)
 
 **5. [Saving your profile](4.-Saving-your-profile)**
 
