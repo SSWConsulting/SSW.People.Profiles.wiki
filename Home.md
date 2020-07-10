@@ -10,16 +10,16 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 ![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-all-areas.png)
 **Figure: Highlighted are the different areas that can be edited on the profile**
 
-<table>
+<table >
 <tr>
-<td>
+<td width="2000">
 Top-left:
 <ul>
 <li><a href="../2.-Updating-CRM#name-widget" >Name widget</a></li>
 <li><a href="../2.-Updating-CRM#skills-widget" >Skills widget</a></li>
 </ul>
 </td>
-<td>
+<td width="2000">
 Top-right:
 <ul>
 <li><a href="../2.-Updating-CRM#social-widget" >Social widget</a></li>
