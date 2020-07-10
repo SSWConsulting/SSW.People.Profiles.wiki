@@ -15,9 +15,9 @@
 **3. [Editing your profile](3.-Editing-your-profile)**
 * [Profile data](3.-Editing-your-profile#profile-data)
 * [Using Markdown](3.-Editing-your-profile#using-markdown)
-* [Extra - Badges](3.-Editing-your-profile#badges)
-* [Extra - Images](3.-Editing-your-profile#images)
-* [Extra - Audio](3.-Editing-your-profile#audio)
+* [Extra - Badges](3.-Editing-your-profile#extra---badges)
+* [Extra - Images](3.-Editing-your-profile#extra---images)
+* [Extra - Audio](3.-Editing-your-profile#extra---audio)
 
 **4. [Saving your profile](4.-Saving-your-profile)**
 
