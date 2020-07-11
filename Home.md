@@ -35,7 +35,7 @@ A widget is just a section on the page. Each part is created/edited in its own w
 </td>
 <td>
 <ul>
-<li><a href="5.-Editing-your-profile#main-widget" >Main widget <br> (includes the profile text, the badges 🏆, The upcoming talks 📢) </a></li>
+<li><a href="5.-Editing-your-profile#main-widget" >Main widget - includes: <br>the profile text, <br>the badges 🏆, <br>the upcoming talks 📢) </a></li>
 </ul>
 </td>
 </tr>
