@@ -7,7 +7,7 @@ After following these steps, you will have a nice profile page like this:
 **Figure: This is what a profile page looks like**
 
 
-## SSW.People has 8 awesome widgets.
+## SSW.People has 6 awesome widgets.
 A widget is just a section on the page. Each part is created/edited in its own way:
 ![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-all-areas.png)
 **Figure: Highlighted are the different areas that can be edited on the profile**
@@ -35,7 +35,7 @@ A widget is just a section on the page. Each part is created/edited in its own w
 </td>
 <td>
 <ul>
-<li><a href="5.-Editing-your-profile#main-widget" >Main widget</a></li>
+<li><a href="5.-Editing-your-profile#main-widget" >Main widget (includes the profile text, the badges 🏆, The upcoming talks 📢) </a></li>
 </ul>
 </td>
 </tr>
