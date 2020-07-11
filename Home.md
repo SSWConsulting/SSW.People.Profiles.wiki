@@ -16,12 +16,16 @@ A widget is just a section on the page. Each part is created/edited in its own w
 <tr>
 <td width="2000">
 <ul>
+
+Image 1:
 <li><a href="3.-Updating-CRM#name-widget" >#1 Name widget</a></li>
 <li><a href="3.-Updating-CRM#skills-widget" >#2 Skills widget</a></li>
 </ul>
 </td>
 <td width="2000">
 <ul>
+
+Image 2:
 <li><a href="3.-Updating-CRM#skills-widget-todo-christian---public" >#3 Social widget</a></li>
 </ul>
 </td>
@@ -29,12 +33,16 @@ A widget is just a section on the page. Each part is created/edited in its own w
 <tr>
 <td>
 <ul>
+
+Image 3:
 <li><a href="4.-Creating-your-profile#picture-widget" >#4 Picture widget</a></li>
 <li><a href="6.-Extras---Editing-your-profile#extra---audio-widget" >#5 Audio widget 🔊</a></li>
 </ul>
 </td>
 <td>
 <ul>
+
+Image 4:
 <li><a href="5.-Editing-your-profile#main-widget" >#6 Main widget - includes: 
         <br>- the profile text 
         <br>- the badges 🏆 
