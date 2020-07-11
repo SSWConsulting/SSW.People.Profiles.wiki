@@ -20,20 +20,20 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 </td>
 <td width="2000">
 <ul>
-<li><a href="../3.-Updating-CRM#social-widget" >Social widget</a></li>
+<li><a href="3.-Updating-CRM#social-widget" >Social widget</a></li>
 </ul>
 </td>
 </tr>
 <tr>
 <td>
 <ul>
-<li><a href="../4.-Creating-your-profile#picture-widget" >Picture widget</a></li>
-<li><a href="../6.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
+<li><a href="4.-Creating-your-profile#picture-widget" >Picture widget</a></li>
+<li><a href="6.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="../5.-Editing-your-profile#main-widget" >Main widget</a></li>
+<li><a href="5.-Editing-your-profile#main-widget" >Main widget</a></li>
 </ul>
 </td>
 </tr>
