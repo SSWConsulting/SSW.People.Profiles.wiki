@@ -6,7 +6,7 @@ After following these steps, you will have a nice profile page like this:
 ![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-actual-screen.png)
 **Figure: This is what a profile page looks like**
 
-<p>
+<p></p>
 ## SSW.People has 8 awesome widgets.
 A widget is just a section on the page. Each part is created/edited in its own way:
 ![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-all-areas.png)
