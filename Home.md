@@ -14,8 +14,8 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 <tr>
 <td width="2000">
 <ul>
-<li><a href="../3.-Updating-CRM#name-widget" >Name widget</a></li>
-<li><a href="../3.-Updating-CRM#skills-widget" >Skills widget</a></li>
+<li><a href="/3.-Updating-CRM#name-widget" >Name widget</a></li>
+<li><a href="/3.-Updating-CRM#skills-widget" >Skills widget</a></li>
 </ul>
 </td>
 <td width="2000">
