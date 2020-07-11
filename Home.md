@@ -14,26 +14,26 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 <tr>
 <td width="2000">
 <ul>
-<li><a href="../2.-Updating-CRM#name-widget" >Name widget</a></li>
-<li><a href="../2.-Updating-CRM#skills-widget" >Skills widget</a></li>
+<li><a href="../3.-Updating-CRM#name-widget" >Name widget</a></li>
+<li><a href="../3.-Updating-CRM#skills-widget" >Skills widget</a></li>
 </ul>
 </td>
 <td width="2000">
 <ul>
-<li><a href="../2.-Updating-CRM#social-widget" >Social widget</a></li>
+<li><a href="../3.-Updating-CRM#social-widget" >Social widget</a></li>
 </ul>
 </td>
 </tr>
 <tr>
 <td>
 <ul>
-<li><a href="../3.-Creating-your-profile#picture-widget" >Picture widget</a></li>
-<li><a href="../5.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
+<li><a href="../4.-Creating-your-profile#picture-widget" >Picture widget</a></li>
+<li><a href="../6.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="../4.-Editing-your-profile#main-widget" >Main widget</a></li>
+<li><a href="../5.-Editing-your-profile#main-widget" >Main widget</a></li>
 </ul>
 </td>
 </tr>
@@ -42,4 +42,4 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 **Figure: Widgets indicated on the above image**
 
 Other widgets not in the above images:
-* [Youtube widget](5.-Extras---Editing-your-profile#extra---youtube-widget)
+* [Youtube widget](6.-Extras---Editing-your-profile#extra---youtube-widget)
