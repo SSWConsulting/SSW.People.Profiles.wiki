@@ -30,7 +30,7 @@ A widget is just a section on the page. Each part is created/edited in its own w
 <td>
 <ul>
 <li><a href="4.-Creating-your-profile#picture-widget" >Picture widget</a></li>
-<li><a href="6.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget</a></li>
+<li><a href="6.-Extras---Editing-your-profile#extra---audio-widget" >Audio widget 🔊</a></li>
 </ul>
 </td>
 <td>
