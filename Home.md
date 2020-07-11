@@ -20,7 +20,7 @@ Think about it as widgets areas. Each part is created/edited in its own way:
 </td>
 <td width="2000">
 <ul>
-<li><a href="3.-Updating-CRM#social-widget" >Social widget</a></li>
+<li><a href="3.-Updating-CRM#skills-widget-todo-christian---public" >Social widget</a></li>
 </ul>
 </td>
 </tr>
