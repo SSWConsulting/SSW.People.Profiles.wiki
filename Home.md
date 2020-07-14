@@ -59,6 +59,6 @@ Image 4:
 Other widgets not in the above images:
 * [Youtube widget](6.-Extras---Editing-your-profile#extra---youtube-widget)
 
-<img align="left" width="32" height="22" src="https://github.com/SSWConsulting/SSW.People/raw/main/_wiki/images/youtube_social_icon_red.png">
+<img align="left" width="32" height="22" src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/_docs/images/youtube_social_icon_red.png">
 
 [SSW.People YouTube Channel](https://www.youtube.com/channel/UCrr5pDDM5Fnvgk4fCXfsX-A)
