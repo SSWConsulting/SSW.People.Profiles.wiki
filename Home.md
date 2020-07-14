@@ -1,8 +1,8 @@
 ## Welcome to the SSW.People wiki!
 
-Creating and changing your profile is easy, follow the steps on the right -->
+Creating and changing profiles is easy, follow the steps on the right -->
 
-After following these steps, you will have a nice profile page like this:
+After following these steps, a nice profile page can be created like this:
 ![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-actual-screen.png)
 **Figure: This is what a profile page looks like**
 
