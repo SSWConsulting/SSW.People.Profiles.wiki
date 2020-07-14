@@ -35,15 +35,15 @@ Image 2:
 <ul>
 
 Image 3:
-<li><a href="4.-Creating-your-profile#picture-widget" >#4 Picture widget</a></li>
-<li><a href="6.-Extras---Editing-your-profile#extra---audio-widget" >#5 Audio widget 🔊</a></li>
+<li><a href="4.-Creating-profiles#picture-widget" >#4 Picture widget</a></li>
+<li><a href="6.-Extras---Editing-profiles#extra---audio-widget" >#5 Audio widget 🔊</a></li>
 </ul>
 </td>
 <td>
 <ul>
 
 Image 4:
-<li><a href="5.-Editing-your-profile#main-widget" >#6 Main widget - includes: 
+<li><a href="5.-Editing-profiles#main-widget" >#6 Main widget - includes: 
         <br>- the profile text 
         <br>- the badges 🏆 
         <br>- the upcoming talks 📢
@@ -57,7 +57,7 @@ Image 4:
 **Figure: Widgets indicated on the above image**
 
 Other widgets not in the above images:
-* [Youtube widget](6.-Extras---Editing-your-profile#extra---youtube-widget)
+* [Youtube widget](6.-Extras---Editing-profiles#extra---youtube-widget)
 
 ---
 <img align="left" width="32" height="22" src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/_docs/images/youtube_social_icon_red.png">
