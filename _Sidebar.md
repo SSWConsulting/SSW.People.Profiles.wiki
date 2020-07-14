@@ -10,14 +10,14 @@
 * [Social widget](3.-Updating-CRM#social-widget)
 
 **4. [Creating profiles](4.-Creating-profiles)**
-* [Fork the repository](4.-Creating-your-profile#fork-the-repository)
-* [Clone the repository](4.-Creating-your-profile#clone-the-repository)
-* [Create a new People profile](4.-Creating-your-profile#create-a-new-people-profile)
-* [Picture widget](4.-Creating-your-profile#picture-widget)
+* [Fork the repository](4.-Creating-profiles#fork-the-repository)
+* [Clone the repository](4.-Creating-profiles#clone-the-repository)
+* [Create a new People profile](4.-Creating-profiles#create-a-new-people-profile)
+* [Picture widget](4.-Creating-profiles#picture-widget)
 
-**5. [Editing your profile](5.-Editing-your-profile)**
-* [Main widget](5.-Editing-your-profile#main-widget)
-* [Using Markdown](5.-Editing-your-profile#using-markdown)
+**5. [Editing profiles](5.-Editing-profiles)**
+* [Main widget](5.-Editing-profiles#main-widget)
+* [Using Markdown](5.-Editing-profiles#using-markdown)
 
 **6. [Extras - Editing your profile](6.-Extras---Editing-your-profile)**
 * [Badges](6.-Extras---Editing-your-profile#extra---badges)
