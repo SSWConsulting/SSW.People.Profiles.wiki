@@ -9,7 +9,7 @@
 * [Skills widget](3.-Updating-CRM#skills-widget)
 * [Social widget](3.-Updating-CRM#social-widget)
 
-**4. [Creating your profile](4.-Creating-your-profile)**
+**4. [Creating profiles](4.-Creating-profiles)**
 * [Fork the repository](4.-Creating-your-profile#fork-the-repository)
 * [Clone the repository](4.-Creating-your-profile#clone-the-repository)
 * [Create a new People profile](4.-Creating-your-profile#create-a-new-people-profile)
