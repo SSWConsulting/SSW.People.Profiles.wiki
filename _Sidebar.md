@@ -19,13 +19,13 @@
 * [Main widget](5.-Editing-profiles#main-widget)
 * [Using Markdown](5.-Editing-profiles#using-markdown)
 
-**6. [Extras - Editing your profile](6.-Extras---Editing-your-profile)**
-* [Badges](6.-Extras---Editing-your-profile#extra---badges)
-* [Images](6.-Extras---Editing-your-profile#extra---images)
-* [Audio widget](6.-Extras---Editing-your-profile#extra---audio-widget)
-* [Youtube widget](6.-Extras---Editing-your-profile#extra---youtube-widget)
+**6. [Extras - Editing profiles](6.-Extras---Editing-profiles)**
+* [Badges](6.-Extras---Editing-profiles#extra---badges)
+* [Images](6.-Extras---Editing-profiles#extra---images)
+* [Audio widget](6.-Extras---Editing-profiles#extra---audio-widget)
+* [Youtube widget](6.-Extras---Editing-profiles#extra---youtube-widget)
 
-**7. [Saving your profile](7.-Saving-your-profile)**
+**7. [Saving profiles](7.-Saving-profiles)**
 
 **8. [Data structure](8.-Data-structure)**
 * [Json data](8.-Data-structure#json-data)
