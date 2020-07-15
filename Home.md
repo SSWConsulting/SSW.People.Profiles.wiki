@@ -1,3 +1,5 @@
+<img src="https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/_wiki/images/ssw-banner.png">
+
 ## Welcome to the SSW.People wiki!
 
 Creating and changing profiles is easy, follow the steps on the right -->
@@ -58,6 +60,8 @@ Image 4:
 
 Other widgets not in the above images:
 * [Youtube widget](6.-Extras---Editing-profiles#extra---youtube-widget)
+
+[Next Step: 1. Quick Edits >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/1.-Quick-Edits)
 
 ---
 <img align="left" width="32" height="22" src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/_docs/images/youtube_social_icon_red.png">
