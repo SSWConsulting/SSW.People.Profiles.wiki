@@ -38,7 +38,7 @@ Image 2:
 
 Image 3:
 <li><a href="4.-Creating-profiles#picture-widget" >#4 Picture widget</a></li>
-<li><a href="6.-Extras---Editing-profiles#extra---audio-widget" >#5 Audio widget 🔊</a></li>
+<li><a href="6.-Extras-‐-Editing-profiles#extra---audio-widget" >#5 Audio widget 🔊</a></li>
 </ul>
 </td>
 <td>
@@ -59,7 +59,7 @@ Image 4:
 **Figure: Widgets indicated on the above image**
 
 Other widgets not in the above images:
-* [Youtube widget](6.-Extras---Editing-profiles#extra---youtube-widget)
+* [Youtube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
 
 [Next Step: 1. Quick Edits >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/1.-Quick-Edits)
 
