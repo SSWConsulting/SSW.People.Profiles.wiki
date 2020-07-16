@@ -1,7 +1,7 @@
 This is the list of all the badges available to display on your profile using the custom tag `[[imgBadge]]`. 
 
 ## Adding a badge
-Refer to [3.Editing your profile - Badges](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/3.-Editing-your-profile#badges) for instructions.
+Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/6.-Extras-%E2%80%90-Editing-profiles#extra---badges) for instructions.
 
 ## Certifications
 ### CISCO
