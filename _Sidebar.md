@@ -17,7 +17,6 @@
 
 **5. [Editing profiles](5.-Editing-profiles)**
 * [Main widget](5.-Editing-profiles#main-widget)
-* [Using Markdown](5.-Editing-profiles#using-markdown)
 
 **6. [Extras - Editing profiles](6.-Extras-‐-Editing-profiles)**
 * [Badges](6.-Extras-‐-Editing-profiles#extra---badges)
