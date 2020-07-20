@@ -59,8 +59,8 @@ Image 4:
 **Figure: Widgets indicated on the above image**
 
 Other widgets not in the above images:
-* [Youtube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
-* Youtube Contribution graph
+* [YouTube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
+* GitHub Contributions Chart
 
 [Next Step: 1. Quick Edits >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/1.-Quick-Edits)
 
