@@ -60,7 +60,7 @@ Image 4:
 
 Other widgets not in the above images:
 * [YouTube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
-* GitHub Contributions Chart
+* [GitHub Contributions widget](6.-Extras-‐-Editing-profiles#extra---gitHub-contributions-widget)
 
 [Next Step: 1. Quick Edits >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/1.-Quick-Edits)
 
