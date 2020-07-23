@@ -22,7 +22,8 @@
 * [Badges](6.-Extras-‐-Editing-profiles#extra---badges)
 * [Images](6.-Extras-‐-Editing-profiles#extra---images)
 * [Audio widget](6.-Extras-‐-Editing-profiles#extra---audio-widget)
-* [Youtube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
+* [YouTube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
+* [GitHub Contributions widget](6.-Extras-‐-Editing-profiles#extra---github-contributions-widget)
 
 **7. [Saving profiles](7.-Saving-profiles)**
 
