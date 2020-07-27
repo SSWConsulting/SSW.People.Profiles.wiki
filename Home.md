@@ -30,7 +30,7 @@ Image 1:
 <ul>
 
 Image 2:
-<li><a href="3.-Updating-CRM#skills-widget-todo-christian---public" >#3 Social widget</a></li>
+<li><a href="3.-Updating-CRM#skills-widget-todo-christian---public" >#3 Social widget 🔗</a></li>
 </ul>
 </td>
 </tr>
