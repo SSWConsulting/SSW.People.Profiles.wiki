@@ -22,7 +22,7 @@ A widget is just a section on the page. Each part is created/edited in its own w
 <ul>
 
 Image 1:
-<li><a href="3.-Updating-CRM#name-widget" >#1 Name widget</a></li>
+<li><a href="3.-Updating-CRM#name-widget" >#1 Name widget 💬</a></li>
 <li><a href="3.-Updating-CRM#skills-widget" >#2 Skills widget 💻</a></li>
 </ul>
 </td>
