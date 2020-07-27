@@ -39,7 +39,7 @@ Image 2:
 <ul>
 
 Image 3:
-<li><a href="4.-Creating-profiles#picture-widget" >#4 Picture widget</a></li>
+<li><a href="4.-Creating-profiles#picture-widget" >#4 Picture widget 🖼️</a></li>
 <li><a href="6.-Extras-‐-Editing-profiles#extra---audio-widget" >#5 Audio widget 🔊</a></li>
 </ul>
 </td>
