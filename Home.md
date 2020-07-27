@@ -61,7 +61,7 @@ Image 4:
 **Figure: Widgets indicated on the above image**
 
 Other widgets not in the above images:
-* [YouTube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget) :yt:
+* [YouTube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget) ▶️
 * [GitHub Contributions widget](6.-Extras-‐-Editing-profiles#extra---gitHub-contributions-widget) :octocat:
 
 [Next Step: 1. Quick Edits >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/1.-Quick-Edits)
