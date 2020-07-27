@@ -48,7 +48,7 @@ Image 3:
 
 Image 4:
 <li><a href="5.-Editing-profiles#main-widget" >#6 Main widget - includes: 
-        <br>- the profile text 
+        <br>- the profile text 📄
         <br>- the badges 🏆 
         <br>- the upcoming talks 📢
       </a>
