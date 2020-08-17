@@ -27,9 +27,11 @@
 
 **7. [Saving profiles](7.-Saving-profiles)**
 
-**8. [Data structure](8.-Data-structure)**
-* [Json data](8.-Data-structure#json-data)
-* [Markdown data](8.-Data-structure#markdown-data)
+**8. [Updating your Fork](8.-Updating-your-Fork)**
 
-**9. Appendix**
+**9. [Data structure](9.-Data-structure)**
+* [Json data](9.-Data-structure#json-data)
+* [Markdown data](9.-Data-structure#markdown-data)
+
+**10. Appendix**
 * [Badge Library](Badge-Library)
