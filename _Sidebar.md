@@ -27,7 +27,7 @@
 
 **7. [Saving profiles](7.-Saving-profiles)**
 
-**8. [Updating your Fork](8.-Updating-your-Fork)**
+**8. [Updating your fork](8.-Updating-your-fork)**
 
 **9. [Data structure](9.-Data-structure)**
 * [Json data](9.-Data-structure#json-data)
