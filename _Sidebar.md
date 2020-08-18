@@ -29,8 +29,8 @@
 
 **8. [Updating your fork](8.-Updating-your-fork)**
 * [Why do I need to Update my fork?](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/8.-Updating-your-fork#why-do-i-need-to-update-my-fork)
-* [Update your fork using GitHub](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/8.-Updating-your-fork#update-your-fork-using-github)
 * [Update your fork using Git](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/8.-Updating-your-fork#update-your-fork-using-git)
+* [Update your fork using GitHub](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/8.-Updating-your-fork#update-your-fork-using-github)
 
 **9. [Data structure](9.-Data-structure)**
 * [Json data](9.-Data-structure#json-data)
