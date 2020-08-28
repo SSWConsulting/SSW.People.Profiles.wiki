@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/_docs/images/ssw-banner.png">
 
 ## Welcome to the SSW.People wiki!
-For information on why we created SSW.People, see [Adam’s blog post about the SSW.People project](https://adamcogan.com/2020/02/10/introducing-ssw-people/).
+For information on why we created SSW.People, see [Adam’s blog post about the SSW.People project](https://adamcogan.com/2020/02/10/introducing-ssw-people/).  
 You can also [watch the video on why we chose GitHub as the backend for SSW.People](https://youtu.be/_8SfM-sO9sk).
 
 Creating and changing profiles is easy, follow the steps on the right -->
