@@ -19,6 +19,7 @@ A widget is just a section on the page. Each part is created/edited in its own w
 <table >
 <tr>
 <td width="2000">
+![](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/people-widget-1.jpg)
 <ul>
 
 Image 1 (top left):
