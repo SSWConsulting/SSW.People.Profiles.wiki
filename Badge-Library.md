@@ -365,7 +365,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Designer-adobe-premiere.png</td>
 <td>Designer-web-ux.png</td>
 <td>Designer-adobe-figma.png</td>
-<td>Designer-adobe-sketch.png</td>
+<td>Designer-sketch.png</td>
 </tr>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Designer-pwa.png"/></td>
