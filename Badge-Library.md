@@ -4,67 +4,6 @@ This is the list of all the badges available to display on your profile using th
 Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/6.-Extras-%E2%80%90-Editing-profiles#extra---badges) for instructions.
 
 ## Certifications
-### CISCO
-<table>
-<tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccda.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccdp.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccna.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccnp.png"/></td>
-</tr>
-<tr>
-<td>Certification-Cisco-ccda.png</td>
-<td>Certification-Cisco-ccdp.png</td>
-<td>Certification-Cisco-ccna.png</td>
-<td>Certification-Cisco-ccnp.png</td>
-</tr>
-</table>
-
-### Google
-<table>
-<tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-display.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-mobile.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-search.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-video.png"/></td>
-</tr>
-<tr>
-<td>Certification-google-ads-display.png</td>
-<td>Certification-google-ads-mobile.png</td>
-<td>Certification-google-ads-search.png</td>
-<td>Certification-google-ads-video.png</td>
-</tr>
-<tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-analytics-individual.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-digital-sales.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-shopping.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-display.png"/></td>
-</tr>
-<tr>
-<td>Certification-google-analytics-individual.png</td>
-<td>Certification-google-digital-sales.png</td>
-<td>Certification-google-shopping.png</td>
-<td>Certification-google-award-ads-display.png</td>
-</tr>
-<tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-fundamentals.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-mobile.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-search.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-shopping.png"/></td>
-</tr>
-<tr>
-<td>Certification-google-award-ads-fundamentals.png</td>
-<td>Certification-google-award-ads-mobile.png</td>
-<td>Certification-google-award-ads-search.png</td>
-<td>Certification-google-award-ads-shopping.png</td>
-</tr>
-<tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-video.png"/></td>
-</tr>
-<tr>
-<td>Certification-google-award-ads-video.png</td>
-</tr>
-</table>
 
 ### Microsoft
 <table>
@@ -149,6 +88,68 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Certification-scrumorg-product-owner-adv.png</td>
 <td>Certification-scrumorg-trainer.png</td>
 <td>Certification-scrumorg-ux.png</td>
+</tr>
+</table>
+
+### CISCO
+<table>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccda.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccdp.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccna.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccnp.png"/></td>
+</tr>
+<tr>
+<td>Certification-Cisco-ccda.png</td>
+<td>Certification-Cisco-ccdp.png</td>
+<td>Certification-Cisco-ccna.png</td>
+<td>Certification-Cisco-ccnp.png</td>
+</tr>
+</table>
+
+### Google
+<table>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-display.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-mobile.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-search.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-video.png"/></td>
+</tr>
+<tr>
+<td>Certification-google-ads-display.png</td>
+<td>Certification-google-ads-mobile.png</td>
+<td>Certification-google-ads-search.png</td>
+<td>Certification-google-ads-video.png</td>
+</tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-analytics-individual.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-digital-sales.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-shopping.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-display.png"/></td>
+</tr>
+<tr>
+<td>Certification-google-analytics-individual.png</td>
+<td>Certification-google-digital-sales.png</td>
+<td>Certification-google-shopping.png</td>
+<td>Certification-google-award-ads-display.png</td>
+</tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-fundamentals.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-mobile.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-search.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-shopping.png"/></td>
+</tr>
+<tr>
+<td>Certification-google-award-ads-fundamentals.png</td>
+<td>Certification-google-award-ads-mobile.png</td>
+<td>Certification-google-award-ads-search.png</td>
+<td>Certification-google-award-ads-shopping.png</td>
+</tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-award-ads-video.png"/></td>
+</tr>
+<tr>
+<td>Certification-google-award-ads-video.png</td>
 </tr>
 </table>
 
