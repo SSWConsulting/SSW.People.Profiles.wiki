@@ -185,6 +185,14 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 ### Microsoft Azure
 <table>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Azure-Fundamentals.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Azure-Data-Engineer.png"/></td>
+</tr>
+<tr>
+<td>Certification-Azure-Fundamentals.png</td>
+<td>Certification-Azure-Data-Engineer.png</td>
+</tr>
+<tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-devops.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-iot.png"/></td>
