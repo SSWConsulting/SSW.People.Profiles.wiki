@@ -1,11 +1,13 @@
-This is the list of all the badges available to display on your profile using the custom tag `[[imgBadge]]`. 
+This is the list of all the badges available to display on your profile using the custom `[[imgBadge]]` tag. 
 
 ## Adding a badge
+
 Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/6.-Extras-%E2%80%90-Editing-profiles#extra---badges) for instructions.
 
 ## Certifications
 
 ### Microsoft
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-developer-alm.png"/></td>
@@ -32,6 +34,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ### Scrum Alliance
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-scrumalliance-developer-1.png"/></td>
@@ -66,6 +69,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ### Scrum.org
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-scrumorg-developer.png"/></td>
@@ -92,6 +96,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ### CISCO
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-Cisco-ccda.png"/></td>
@@ -108,6 +113,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ### Google
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-google-ads-display.png"/></td>
@@ -154,6 +160,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ## Events
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Event-DDD-Brisbane.png"/></td>
@@ -171,26 +178,27 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Event-Microsoft-Ignite.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Event-ug-melbourne.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Event-ug-sydney.png"/></td>
-<td></td>
 </tr>
 <tr>
 <td>Event-Microsoft-Ignite.png</td>
 <td>Event-ug-melbourne.png</td>
 <td>Event-ug-sydney.png</td>
-<td></td>
 </tr>
 </table>
 
 ## Business
+
 ### Microsoft Azure
+
 <table>
 <tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-fundamentals.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-data-engineer-associate.png"/></td>
+<td colspan="4">
+<img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-devops-banner.png"/>
+</td>
 </tr>
 <tr>
-<td>Certification-microsoft-azure-fundamentals.png</td>
-<td>Certification-microsoft-azure-data-engineer-associate.png</td>
+<td colspan="4">Business-microsoft-azure-devops-banner.png
+</td>
 </tr>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure.png"/></td>
@@ -205,33 +213,32 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Business-microsoft-azure-machinelearning.png</td>
 </tr>
 <tr>
-<td colspan="4">
-<img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-devops-banner.png"/>
-</td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-fundamentals.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-data-engineer-associate.png"/></td>
 </tr>
 <tr>
-<td colspan="4">Business-microsoft-azure-devops-banner.png
-</td>
+<td>Certification-microsoft-azure-fundamentals.png</td>
+<td>Certification-microsoft-azure-data-engineer-associate.png</td>
 </tr>
 </table>
 
 ### Microsoft Dynamics
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-dynamics.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-dynamics-powerapps.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-dynamics-powerbi.png"/></td>
-<td></td>
 </tr>
 <tr>
 <td>Business-microsoft-dynamics.png</td>
 <td>Business-microsoft-dynamics-powerapps.png</td>
 <td>Business-microsoft-dynamics-powerbi.png</td>
-<td></td>
 </tr>
 </table>
 
 ### Microsoft Office365
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-office365.png"/></td>
@@ -253,22 +260,22 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ### Other
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-itil.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-scrum.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-zendesk.png"/></td>
-<td></td>
 </tr>
 <tr>
 <td>Business-itil.png</td>
 <td>Business-scrum.png</td>
 <td>Business-zendesk.png</td>
-<td></td>
 </tr>
 </table>
 
 ## Developers
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-angular.png"/></td>
@@ -351,6 +358,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 ## Designers
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Designer-adobe-aftereffects.png"/></td>
@@ -402,8 +410,8 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
-
 ## SysAdmin
+
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/SysAdmin-aruba.png"/></td>
