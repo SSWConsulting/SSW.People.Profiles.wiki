@@ -434,5 +434,5 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </table>
 
 <p align="center">
-  <img width="300" src="https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/.github/instructions/images/Flag.gif">
+  <img width="300" src="https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/_docs/images/flag.png_">
 </p>

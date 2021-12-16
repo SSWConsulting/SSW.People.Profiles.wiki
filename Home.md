@@ -8,10 +8,10 @@ You can also [watch the video on why we chose GitHub as the backend for SSW.Peop
 Creating and changing profiles is easy, follow the steps on the right -->
 
 After following these steps, a nice profile page can be created like this:
-![Completed profile page](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/.github/instructions/images/sugarlearning-actual-screen.png)  
+![Completed profile page](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/example-people-profile-complete.png)  
 **Figure: This is what a profile page looks like**
 
-## SSW.People has 6 awesome widgets.
+## SSW.People has 6 awesome widgets
 
 A widget is just a section on the page. Each part is created/edited in its own way:
 
