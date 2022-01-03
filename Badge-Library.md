@@ -433,6 +433,19 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
+## Automation
+
+<table>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Automation-Control4.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Automation-KNX.png"/></td>
+</tr>
+<tr>
+<td>Automation-Control4.png</td>
+<td>Automation-KNX.png</td>
+</tr>
+</table>
+
 <p align="center">
   <img width="300" src="https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/_docs/images/flag.png_">
 </p>
