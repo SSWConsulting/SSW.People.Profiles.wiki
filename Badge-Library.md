@@ -410,7 +410,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
-## SysAdmin
+## SysAdmins
 
 <table>
 <tr>
