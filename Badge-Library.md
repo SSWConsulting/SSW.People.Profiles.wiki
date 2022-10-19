@@ -231,6 +231,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-dynamics.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-dynamics-powerapps.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-dynamics-powerbi.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-power-platform-app-maker-associate.png"/></td>
 </tr>
 <tr>
 <td>Business-microsoft-dynamics.png</td>
