@@ -237,6 +237,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Business-microsoft-dynamics.png</td>
 <td>Business-microsoft-dynamics-powerapps.png</td>
 <td>Business-microsoft-dynamics-powerbi.png</td>
+<td>Certification-microsoft-power-platform-app-maker-associate.png</td>
 </tr>
 </table>
 
