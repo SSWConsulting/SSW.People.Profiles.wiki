@@ -11,7 +11,6 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <table>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-developer-alm.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-power-platform-fundamentals.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-developer-app-builder.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-developer-sharepoint.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-developer-webapps.png"/></td>
@@ -215,6 +214,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-fundamentals.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-power-platform-fundamentals.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-data-engineer-associate.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-security-engineer.png"/></td>
 </tr>
