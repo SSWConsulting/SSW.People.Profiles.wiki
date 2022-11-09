@@ -220,6 +220,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 <tr>
 <td>Certification-microsoft-azure-fundamentals.png</td>
+<td>Certification-microsoft-power-platform-fundamentals.png</td>
 <td>Certification-microsoft-azure-data-engineer-associate.png</td>
 <td>Certification-microsoft-azure-security-engineer.png</td>
 </tr>
