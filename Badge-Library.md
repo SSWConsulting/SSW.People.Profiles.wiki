@@ -213,7 +213,6 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Business-microsoft-azure-machinelearning.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-developer-associate.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-fundamentals.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-power-platform-fundamentals.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-data-engineer-associate.png"/></td>
