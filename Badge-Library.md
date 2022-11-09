@@ -224,6 +224,12 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Certification-microsoft-azure-data-engineer-associate.png</td>
 <td>Certification-microsoft-azure-security-engineer.png</td>
 </tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-developer-associate.png"/></td>
+</tr>
+<tr>
+<td>Certification-microsoft-azure-developer-associate</td>
+</tr>
 </table>
 
 ### Microsoft Dynamics
