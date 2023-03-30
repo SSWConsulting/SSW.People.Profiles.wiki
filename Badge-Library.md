@@ -304,69 +304,71 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Developer-cognitive-services.png</td>
 </tr>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-c-plusplus.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-c-sharp.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-devops.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-docker.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-code.png"/></td>
 </tr>
 <tr>
+<td>Developer-c-plusplus.png</td>
 <td>Developer-c-sharp.png</td>
 <td>Developer-devops.png</td>
 <td>Developer-docker.png</td>
-<td>Developer-dotnet-code.png</td>
 </tr>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-code.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-core.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-foundation.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-machine-learning.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-mvc.png"/></td>
 </tr>
 <tr>
+<td>Developer-dotnet-code.png</td>
 <td>Developer-dotnet-core.png</td>
 <td>Developer-dotnet-foundation.png</td>
 <td>Developer-dotnet-machine-learning.png</td>
-<td>Developer-dotnet-mvc.png</td>
 </tr>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-dotnet-mvc.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-j-query.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-js.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-kubernetes.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-linux.png"/></td>
 </tr>
 <tr>
+<td>Developer-dotnet-mvc.png</td>
 <td>Developer-j-query.png</td>
 <td>Developer-js.png</td>
 <td>Developer-kubernetes.png</td>
-<td>Developer-linux.png</td>
 </tr>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-linux.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-ngrx.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-node-js.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-powershell.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-python.png"/></td>
 </tr>
 <tr>
+<td>Developer-linux.png</td>
 <td>Developer-ngrx.png</td>
 <td>Developer-node-js.png</td>
 <td>Developer-powershell.png</td>
-<td>Developer-python.png</td>
 </tr>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-python.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-react.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-rxjs.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-sitefinity.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-vuejs.png"/></td>
 </tr>
 <tr>
+<td>Developer-python.png</td>
 <td>Developer-react.png</td>
 <td>Developer-rxjs.png</td>
 <td>Developer-sitefinity.png</td>
-<td>Developer-vuejs.png</td>
 </tr>
 <tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-vuejs.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-xamarin.png"/></td>
 </tr>
 <tr>
+<td>Developer-vuejs.png</td>
 <td>Developer-xamarin.png</td>
 </tr>
 </table>
