@@ -366,10 +366,12 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-vuejs.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-xamarin.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-rust.png"/></td>
 </tr>
 <tr>
 <td>Developer-vuejs.png</td>
 <td>Developer-xamarin.png</td>
+<td>Developer-rust.png</td>
 </tr>
 </table>
 
