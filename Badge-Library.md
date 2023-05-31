@@ -367,11 +367,13 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-vuejs.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-xamarin.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-rust.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-flutter.png"/></td>
 </tr>
 <tr>
 <td>Developer-vuejs.png</td>
 <td>Developer-xamarin.png</td>
 <td>Developer-rust.png</td>
+<td>Developer-flutter.png</td>
 </tr>
 </table>
 
