@@ -280,11 +280,13 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-itil.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-scrum.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-zendesk.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-OpenAI-ChatGPT.png"/></td>
 </tr>
 <tr>
 <td>Business-itil.png</td>
 <td>Business-scrum.png</td>
 <td>Business-zendesk.png</td>
+<td>Developer-OpenAI-ChatGPT.png</td>
 </tr>
 </table>
 
@@ -374,6 +376,12 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Developer-xamarin.png</td>
 <td>Developer-rust.png</td>
 <td>Developer-flutter.png</td>
+</tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-OpenAI.png"/></td>
+</tr>
+<tr>
+<td>Developer-OpenAI.png</td>
 </tr>
 </table>
 
