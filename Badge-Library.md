@@ -379,9 +379,13 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-OpenAI.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-c.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Developer-zig.png"/></td>
 </tr>
 <tr>
 <td>Developer-OpenAI.png</td>
+<td>Developer-c.png</td>
+<td>Developer-zig.png</td>
 </tr>
 </table>
 
