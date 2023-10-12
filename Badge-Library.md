@@ -290,6 +290,18 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Business-zendesk.png</td>
 <td>Developer-OpenAI-ChatGPT.png</td>
 </tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/kusto-detective-agency-complete-season1.png"/></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>kusto-detective-agency-complete-season1.png</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 ## Developers
