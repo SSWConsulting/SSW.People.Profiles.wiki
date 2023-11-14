@@ -159,6 +159,17 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
+### Other
+
+<table>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/CPA-Australia.png"/></td>
+</tr>
+<tr>
+<td>CPA-Australia.png</td>
+</tr>
+</table>
+
 ## Events
 
 <table>
