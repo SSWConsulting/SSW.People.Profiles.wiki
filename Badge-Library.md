@@ -292,13 +292,13 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 <tr>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/kusto-detective-agency-complete-season1.png"/></td>
-<td></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/CPA-Australia.png"/></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>kusto-detective-agency-complete-season1.png</td>
-<td></td>
+<td>CPA-Australia.png</td>
 <td></td>
 <td></td>
 </tr>
