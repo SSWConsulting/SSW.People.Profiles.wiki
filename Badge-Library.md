@@ -159,6 +159,17 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
+### AWS
+
+<table>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-aws-cloud-practitioner-foundational.png"/></td>
+</tr>
+<tr>
+<td>Certification-aws-cloud-practitioner-foundational.png</td>
+</tr>
+</table>
+
 ### Other
 
 <table>
