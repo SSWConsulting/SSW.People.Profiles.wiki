@@ -303,6 +303,19 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
+### POTY Finalist
+
+<table>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-poty-finalist-education-shrunk.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-poty-finalist-inclusion-shrunk.png"/></td>
+</tr>
+<tr>
+<td>Certification-poty-finalist-education-shrunk.png</td>
+<td>Certification-poty-finalist-inclusion-shrunk.png</td>
+</tr>
+</table>
+
 ### Other
 
 <table>
