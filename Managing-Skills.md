@@ -17,6 +17,8 @@ When adding new skills
 1. If there is one, call a [Consulting Service Master](https://ssw.crm6.dynamics.com/main.aspx?appid=ceb1e6d5-a0f3-ed11-8849-002248188bd5&pagetype=entityrecord&etn=ssw_responsibility&id=6e5f9560-bb52-ee11-be6f-6045bd3df5b0&lid=1729503215264) to get approval
 1. Once approved, go back to [CRM | Skills](https://ssw.crm6.dynamics.com/main.aspx?appid=05daa2a9-8768-446e-b9d3-580c8a6f9b8b&pagetype=entitylist&etn=ssw_skill&viewid=d1ef6de0-fbaf-4ee1-bb64-ff31c579e892&viewType=1039)
 1. Press `+ New` and fill out the details
+1. Add the new skill to your profile
+✅ Done
 
 ```mermaid
 erDiagram
