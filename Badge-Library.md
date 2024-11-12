@@ -214,52 +214,51 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 
 <table>
 <tr>
-<td colspan="4">
-<img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-devops-banner.png"/>
-</td>
+  <td colspan="4">
+    <img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Business-microsoft-azure-devops-banner.png" alt="Azure DevOps Banner" />
+  </td>
 </tr>
 <tr>
-<td colspan="4">Business-microsoft-azure-devops-banner.png
-</td>
+  <td colspan="4">Business-microsoft-azure-devops-banner.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-devops.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-iot.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Business-microsoft-azure-machinelearning.png"/></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Business-microsoft-azure.png" alt="Microsoft Azure" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Business-microsoft-azure-devops.png" alt="Microsoft Azure DevOps" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Business-microsoft-azure-iot.png" alt="Microsoft Azure IoT" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Business-microsoft-azure-machinelearning.png" alt="Microsoft Azure Machine Learning" /></td>
 </tr>
 <tr>
-<td>Business-microsoft-azure.png</td>
-<td>Business-microsoft-azure-devops.png</td>
-<td>Business-microsoft-azure-iot.png</td>
-<td>Business-microsoft-azure-machinelearning.png</td>
+  <td>Business-microsoft-azure.png</td>
+  <td>Business-microsoft-azure-devops.png</td>
+  <td>Business-microsoft-azure-iot.png</td>
+  <td>Business-microsoft-azure-machinelearning.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-fundamentals.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-power-platform-fundamentals.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-data-engineer-associate.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-security-engineer.png"/></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-fundamentals.png" alt="Azure Fundamentals" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-power-platform-fundamentals.png" alt="Power Platform Fundamentals" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-data-engineer-associate.png" alt="Azure Data Engineer Associate" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-security-engineer.png" alt="Azure Security Engineer" /></td>
 </tr>
 <tr>
-
-<td>Certification-microsoft-azure-fundamentals.png</td>
-<td>Certification-microsoft-power-platform-fundamentals.png</td>
-<td>Certification-microsoft-azure-data-engineer-associate.png</td>
-<td>Certification-microsoft-azure-security-engineer.png</td>
+  <td>Certification-microsoft-azure-fundamentals.png</td>
+  <td>Certification-microsoft-power-platform-fundamentals.png</td>
+  <td>Certification-microsoft-azure-data-engineer-associate.png</td>
+  <td>Certification-microsoft-azure-security-engineer.png</td>
 </tr>
 <tr>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-security-operations-analyst.png/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-developer-associate.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-network-engineer.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-virtual-desktop.png"/></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-security-operations-analyst.png" alt="Azure Security Operations Analyst" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-developer-associate.png" alt="Azure Developer Associate" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-network-engineer.png" alt="Azure Network Engineer" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-microsoft-azure-virtual-desktop.png" alt="Azure Virtual Desktop" /></td>
 </tr>
 <tr>
-<td>Certification-microsoft-azure-security-operations-analyst.png</td>
-<td>Certification-microsoft-azure-developer-associate.png</td>
-<td>Certification-microsoft-azure-network-engineer.png</td>
-<td>Certification-microsoft-azure-virtual-desktop.png</td>
+  <td>Certification-microsoft-azure-security-operations-analyst.png</td>
+  <td>Certification-microsoft-azure-developer-associate.png</td>
+  <td>Certification-microsoft-azure-network-engineer.png</td>
+  <td>Certification-microsoft-azure-virtual-desktop.png</td>
 </tr>
 </table>
+
 
 ### Microsoft Dynamics
 
