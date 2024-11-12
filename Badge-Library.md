@@ -239,7 +239,7 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-power-platform-fundamentals.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-data-engineer-associate.png"/></td>
 <td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-security-engineer.png"/></td>
-<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-security-engineer.png/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Certification-microsoft-azure-security-operations-analyst.png/></td>
 </tr>
 <tr>
 <td>Certification-microsoft-azure-fundamentals.png</td>
