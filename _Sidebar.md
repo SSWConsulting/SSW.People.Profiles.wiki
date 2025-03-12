@@ -9,6 +9,7 @@
     * [New employees](3.-Updating-CRM#new-employees)
     * [Name widget](3.-Updating-CRM#name-widget)
     * [Skills widget](3.-Updating-CRM#skills-widget)
+    * [Public Photos widget](3.-Updating-CRM#public-photos-widget)
     * [Managing Skills](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/Managing-Skills)
     * [Social widget](3.-Updating-CRM#social-widget)
 
