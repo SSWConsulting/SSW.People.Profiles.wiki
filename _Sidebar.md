@@ -29,6 +29,7 @@
     * [Images](6.-Extras-‐-Editing-profiles#extra---images)
     * [Audio widget](6.-Extras-‐-Editing-profiles#extra---audio-widget)
     * [YouTube widget](6.-Extras-‐-Editing-profiles#extra---youtube-widget)
+    * [Public Photos widget](6.-Extras-‐-Editing-profiles#extra---public-photos-widget)
     * [GitHub Contributions widget](6.-Extras-‐-Editing-profiles#extra---github-contributions-widget)
 
 7. **[Saving profiles](7.-Saving-profiles)**
