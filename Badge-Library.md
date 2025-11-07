@@ -497,6 +497,16 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Designer-youtube.png</td>
 <td>Designer-vimeo.png</td>
 </tr>
+<tr>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Designer-framer.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Designer-adobecc.png"/></td>
+<td><img src="https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/badges/Designer-cursor.png"/></td>
+</tr>
+<tr>
+<td>Designer-framer</td>
+<td>Designer-adobecc</td>
+<td>Designer-cursor</td>
+</tr>
 </table>
 
 ## SysAdmins
