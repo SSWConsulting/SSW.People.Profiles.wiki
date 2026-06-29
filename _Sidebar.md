@@ -11,6 +11,7 @@
     * [Skills widget](3.-Updating-CRM#skills-widget)
     * [Public Photos widget](3.-Updating-CRM#public-photos-widget)
     * [Managing Skills](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/Managing-Skills)
+    * [Refreshing CRM changes on SSW.People](Refreshing-CRM-changes-on-SSW.People)
     * [Social widget](3.-Updating-CRM#social-widget)
 
 4. **[Creating profiles](4.-Creating-profiles)**
