@@ -159,6 +159,19 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 </tr>
 </table>
 
+### GitHub
+
+<table>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-github-agentic-ai-developer.png" alt="GitHub Certified: Agentic AI Developer" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Certification-github-copilot.png" alt="GitHub Certified: GitHub Copilot" /></td>
+</tr>
+<tr>
+  <td>Certification-github-agentic-ai-developer.png</td>
+  <td>Certification-github-copilot.png</td>
+</tr>
+</table>
+
 ### AWS
 
 <table>
@@ -443,6 +456,16 @@ Refer to [6. Extras - Editing profiles - Badges](https://github.com/SSWConsultin
 <td>Developer-OpenAI.png</td>
 <td>Developer-c.png</td>
 <td>Developer-zig.png</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Developer-dart.png" alt="Dart" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Developer-firebase.png" alt="Firebase" /></td>
+  <td><img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People.Profiles/main/badges/Developer-playwright.png" alt="Playwright" /></td>
+</tr>
+<tr>
+  <td>Developer-dart.png</td>
+  <td>Developer-firebase.png</td>
+  <td>Developer-playwright.png</td>
 </tr>
 </table>
 
